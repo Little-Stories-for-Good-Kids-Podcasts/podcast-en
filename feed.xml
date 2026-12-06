@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Little Stories for Good Kids</title>
+  <link>https://little-stories-for-good-kids-podcasts.github.io/podcast-en/</link>
+  <atom:link href="https://little-stories-for-good-kids-podcasts.github.io/podcast-en/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Short, gentle stories for children aged 6 to 10 about friendship, kindness and clever thinking. Each episode is one complete story.</description>
+  <language>en</language>
+  <lastBuildDate>Sun, 06 Dec 2026 11:26:01 +0000</lastBuildDate>
+  <itunes:author>Little Stories for Good Kids</itunes:author>
+  <itunes:owner>
+    <itunes:name>Little Stories for Good Kids</itunes:name>
+    <itunes:email>merinaz.tajik@gmail.com</itunes:email>
+  </itunes:owner>
+  <itunes:image href="https://little-stories-for-good-kids-podcasts.github.io/podcast-en/cover.jpg"/>
+  <image><url>https://little-stories-for-good-kids-podcasts.github.io/podcast-en/cover.jpg</url><title>Little Stories for Good Kids</title><link>https://little-stories-for-good-kids-podcasts.github.io/podcast-en/</link></image>
+  <itunes:category text="Kids &amp; Family">
+    <itunes:category text="Stories"/>
+  </itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <podcast:guid>c31f6251-2103-5657-990d-b90f337c8caa</podcast:guid>
+  <item>
+    <title>The Clever Jackal</title>
+    <description>When a sly snake keeps frightening a crow's chicks, a wise jackal shows the crow how to use her wits instead of her strength. A gentle story for children aged 6 to 10 about friendship, courage and clever thinking.</description>
+    <guid isPermaLink="false">80b21ede-0799-4f51-9869-7f4c346fbbf1</guid>
+    <pubDate>Sun, 06 Dec 2026 11:26:01 +0000</pubDate>
+    <enclosure url="https://little-stories-for-good-kids-podcasts.github.io/podcast-en/episodes/clever-jackal.mp3" length="3339164" type="audio/mpeg"/>
+    <itunes:duration>278</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://little-stories-for-good-kids-podcasts.github.io/podcast-en/episodes/clever-jackal.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
